@@ -1,0 +1,412 @@
+{
+  "root": {
+    "data": {
+      "id": "cc-course-root-20260925",
+      "created": 1790294400000,
+      "text": "Claude Code Agent Runtime 源码课程"
+    },
+    "children": [
+      {
+        "data": {
+          "id": "cc-course-goal",
+          "created": 1790294400001,
+          "text": "课程目标"
+        },
+        "children": [
+          {
+            "data": {
+              "id": "cc-goal-interview",
+              "created": 1790294400002,
+              "text": "面试：能画、能讲、能承受源码追问"
+            },
+            "children": []
+          },
+          {
+            "data": {
+              "id": "cc-goal-runtime",
+              "created": 1790294400003,
+              "text": "开发：能从零设计可恢复、可审计 Agent Runtime"
+            },
+            "children": []
+          },
+          {
+            "data": {
+              "id": "cc-goal-boundary",
+              "created": 1790294400004,
+              "text": "边界：源码事实 / 可迁移原理 / 快照私有实现"
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "data": {
+          "id": "cc-stage-1",
+          "created": 1790294400010,
+          "text": "第一阶段｜建立正确地图",
+          "expandState": "expand"
+        },
+        "children": [
+          {
+            "data": {
+              "id": "cc-lesson-00",
+              "created": 1790294400011,
+              "text": "第0课 源码快照、证据等级与阅读方法"
+            },
+            "children": [
+              {
+                "data": {
+                  "id": "cc-lesson-00-q",
+                  "created": 1790294400012,
+                  "text": "验收：任意结论能标明源码事实、语义抽象、推论或外部资料"
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "data": {
+              "id": "cc-lesson-01",
+              "created": 1790294400013,
+              "text": "第1课 Agent、Workflow 与 Claude 开发界面"
+            },
+            "children": [
+              {
+                "data": {
+                  "id": "cc-lesson-01-q",
+                  "created": 1790294400014,
+                  "text": "产出：讲清 API Tool Loop、Tool Runner、Agent SDK、Claude Code、Managed Agents 边界"
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "data": {
+              "id": "cc-lesson-02",
+              "created": 1790294400015,
+              "text": "第2课 Claude Code = Local Agent Runtime"
+            },
+            "children": [
+              {
+                "data": {
+                  "id": "cc-lesson-02-q",
+                  "created": 1790294400016,
+                  "text": "产出：控制面 / 执行面 / 状态面总体架构图"
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "data": {
+          "id": "cc-stage-2",
+          "created": 1790294400020,
+          "text": "第二阶段｜跑通一轮 Agent",
+          "expandState": "expand"
+        },
+        "children": [
+          {
+            "data": {
+              "id": "cc-lesson-03",
+              "created": 1790294400021,
+              "text": "第3课 启动、多入口与运行形态"
+            },
+            "children": []
+          },
+          {
+            "data": {
+              "id": "cc-lesson-04",
+              "created": 1790294400022,
+              "text": "第4课 用户输入与 Context Assembly"
+            },
+            "children": []
+          },
+          {
+            "data": {
+              "id": "cc-lesson-05",
+              "created": 1790294400023,
+              "text": "第5课 Query 状态机——Agent 的心脏"
+            },
+            "children": [
+              {
+                "data": {
+                  "id": "cc-lesson-05-q",
+                  "created": 1790294400024,
+                  "text": "验收：脱离教材画出输入→模型→工具→回灌→终止的完整状态流"
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "data": {
+              "id": "cc-lesson-06",
+              "created": 1790294400025,
+              "text": "第6课 Streaming、Retry 与 Fallback"
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "data": {
+          "id": "cc-stage-3",
+          "created": 1790294400030,
+          "text": "第三阶段｜Tool Runtime 与安全",
+          "expandState": "expand"
+        },
+        "children": [
+          {
+            "data": {
+              "id": "cc-lesson-07",
+              "created": 1790294400031,
+              "text": "第7课 统一 Tool Contract"
+            },
+            "children": []
+          },
+          {
+            "data": {
+              "id": "cc-lesson-08",
+              "created": 1790294400032,
+              "text": "第8课 Tool 执行流水线与错误协议"
+            },
+            "children": []
+          },
+          {
+            "data": {
+              "id": "cc-lesson-09",
+              "created": 1790294400033,
+              "text": "第9课 并发、顺序、取消与后台执行"
+            },
+            "children": []
+          },
+          {
+            "data": {
+              "id": "cc-lesson-10",
+              "created": 1790294400034,
+              "text": "第10课 Permission 与 Human-in-the-loop"
+            },
+            "children": []
+          },
+          {
+            "data": {
+              "id": "cc-lesson-11",
+              "created": 1790294400035,
+              "text": "第11课 Hooks——生命周期扩展，不是安全捷径"
+            },
+            "children": []
+          },
+          {
+            "data": {
+              "id": "cc-lesson-12",
+              "created": 1790294400036,
+              "text": "第12课 Sandbox、Bash 与文件一致性"
+            },
+            "children": [
+              {
+                "data": {
+                  "id": "cc-lesson-12-q",
+                  "created": 1790294400037,
+                  "text": "产出：Agent Code Execution 纵深防御答案"
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "data": {
+          "id": "cc-stage-4",
+          "created": 1790294400040,
+          "text": "第四阶段｜Prompt、Context 与长期状态",
+          "expandState": "expand"
+        },
+        "children": [
+          {
+            "data": {
+              "id": "cc-lesson-13",
+              "created": 1790294400041,
+              "text": "第13课 Prompt Runtime、CLAUDE.md 与缓存边界"
+            },
+            "children": []
+          },
+          {
+            "data": {
+              "id": "cc-lesson-14",
+              "created": 1790294400042,
+              "text": "第14课 Context Budget、Microcompact 与 Compaction"
+            },
+            "children": []
+          },
+          {
+            "data": {
+              "id": "cc-lesson-15",
+              "created": 1790294400043,
+              "text": "第15课 Memory——长期事实、会话摘要与 Agent Scope"
+            },
+            "children": [
+              {
+                "data": {
+                  "id": "cc-lesson-15-q",
+                  "created": 1790294400044,
+                  "text": "验收：讲清 Memory、RAG、Transcript、Summary 的职责边界"
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "data": {
+              "id": "cc-lesson-16",
+              "created": 1790294400045,
+              "text": "第16课 Transcript、Session、Resume 与 Fork"
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "data": {
+          "id": "cc-stage-5",
+          "created": 1790294400050,
+          "text": "第五阶段｜扩展与 Multi-Agent",
+          "expandState": "expand"
+        },
+        "children": [
+          {
+            "data": {
+              "id": "cc-lesson-17",
+              "created": 1790294400051,
+              "text": "第17课 Skills、Commands、Plugins 与 MCP"
+            },
+            "children": []
+          },
+          {
+            "data": {
+              "id": "cc-lesson-18",
+              "created": 1790294400052,
+              "text": "第18课 Plan Mode 是权限状态机"
+            },
+            "children": []
+          },
+          {
+            "data": {
+              "id": "cc-lesson-19",
+              "created": 1790294400053,
+              "text": "第19课 Subagent、Fork Agent 与 Background Task"
+            },
+            "children": []
+          },
+          {
+            "data": {
+              "id": "cc-lesson-20",
+              "created": 1790294400054,
+              "text": "第20课 Teams、Mailbox 与共享 Task List"
+            },
+            "children": []
+          },
+          {
+            "data": {
+              "id": "cc-lesson-21",
+              "created": 1790294400055,
+              "text": "第21课 UI、Observability、Cost 与 Debuggability"
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "data": {
+          "id": "cc-stage-6",
+          "created": 1790294400060,
+          "text": "第六阶段｜迁移、实战与面试",
+          "expandState": "expand"
+        },
+        "children": [
+          {
+            "data": {
+              "id": "cc-lesson-22",
+              "created": 1790294400061,
+              "text": "第22课 从零实现 Mini Claude-Code Runtime"
+            },
+            "children": [
+              {
+                "data": {
+                  "id": "cc-lesson-22-q",
+                  "created": 1790294400062,
+                  "text": "验收：读文件、计划修改、长任务恢复三个案例全部跑通"
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "data": {
+              "id": "cc-lesson-23",
+              "created": 1790294400063,
+              "text": "第23课 把 RAG 数据面接入 Agent Runtime"
+            },
+            "children": [
+              {
+                "data": {
+                  "id": "cc-lesson-23-q",
+                  "created": 1790294400064,
+                  "text": "主线：RAG 选证据；Runtime 管决策、工具、权限、上下文与状态"
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "data": {
+              "id": "cc-lesson-24",
+              "created": 1790294400065,
+              "text": "第24课 系统设计与源码追问模拟"
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "data": {
+          "id": "cc-course-route",
+          "created": 1790294400070,
+          "text": "学习路线"
+        },
+        "children": [
+          {
+            "data": {
+              "id": "cc-route-fast",
+              "created": 1790294400071,
+              "text": "面试速通：0 → 2 → 5 → 7 → 10 → 12 → 14 → 15 → 19 → 23 → 24"
+            },
+            "children": []
+          },
+          {
+            "data": {
+              "id": "cc-route-full",
+              "created": 1790294400072,
+              "text": "完整掌握：0 → 24，每课验收后再进入下一课"
+            },
+            "children": []
+          },
+          {
+            "data": {
+              "id": "cc-route-template",
+              "created": 1790294400073,
+              "text": "每课：场景 → 位置 → 主流程 → 源码 → 取舍 → 失效 → 练习 → 面试复述 → 验收"
+            },
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "template": "right",
+  "theme": "fresh-blue",
+  "version": "1.4.43"
+}
